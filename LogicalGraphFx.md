@@ -8,10 +8,10 @@ Important terminology:
 A schema is a representation of a complex relationship between objects
 
 ##### ALogicElement:
-
+The ALogicElement is a part of schema. The member variables stores coordinates, dimension or other ui stuff. Every class is serializable and will be use for the XML-Import/Export.
 
 ##### AUIElement:
-
+The AUIElement is the representing class for the screen/view. In this class is the ui for an intance of ALogicElement implemented.
 
 
 
